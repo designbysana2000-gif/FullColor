@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>In Full Color</title>
-  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -20,58 +19,50 @@
       text-align: center;
     }
     .title {
-      font-size: 2rem;
+      font-size: 2.4rem;
       font-weight: 700;
       letter-spacing: 0.05em;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.75rem;
       background: linear-gradient(90deg, #e03030, #2060e0, #e030a0, #30a060);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
     .subtitle {
-      font-size: 0.95rem;
-      color: #888888;
-      margin-bottom: 2rem;
+      font-size: 1.05rem;
+      color: #aaaaaa;
+      margin-bottom: 2.5rem;
       max-width: 320px;
-      line-height: 1.6;
-    }
-    model-viewer {
-      width: 100%;
-      max-width: 400px;
-      height: 400px;
-      border-radius: 16px;
-      background-color: #111111;
-      margin-bottom: 1.5rem;
+      line-height: 1.7;
     }
     .ar-button {
       display: inline-block;
       background: #ffffff;
       color: #0a0a0a;
-      font-size: 1rem;
-      font-weight: 600;
-      padding: 0.85rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
       border-radius: 50px;
       text-decoration: none;
-      margin-bottom: 1rem;
+      margin-bottom: 2rem;
       letter-spacing: 0.02em;
     }
     .instructions {
-      font-size: 0.85rem;
-      color: #555555;
-      max-width: 280px;
-      line-height: 1.6;
+      font-size: 1rem;
+      color: #aaaaaa;
+      max-width: 300px;
+      line-height: 1.7;
+      margin-bottom: 0.75rem;
     }
     .step {
-      font-size: 0.85rem;
-      color: #444444;
-      max-width: 280px;
-      line-height: 1.8;
-      margin-top: 0.75rem;
+      font-size: 1rem;
+      color: #cccccc;
+      max-width: 300px;
+      line-height: 2;
       text-align: left;
     }
     .tagline {
-      margin-top: 2rem;
+      margin-top: 3rem;
       font-size: 0.8rem;
       color: #333333;
       letter-spacing: 0.1em;
@@ -81,16 +72,7 @@
 </head>
 <body>
   <p class="title">In Full Color</p>
-  <p class="subtitle">Different bodies. Different stories. One stage.<br>Now they all dance together.</p>
-
-  <model-viewer
-    src="FullColor.usdz"
-    camera-controls
-    auto-rotate
-    shadow-intensity="1"
-    alt="In Full Color AR Experience"
-  >
-  </model-viewer>
+  <p class="subtitle">Different bodies. Different stories. One stage. Now they all dance together.</p>
 
   <a href="FullColor.usdz" download="FullColor.usdz" class="ar-button">
     Download AR Experience
